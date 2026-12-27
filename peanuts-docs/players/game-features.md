@@ -460,7 +460,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Super Mario 3D All-Stars | `010049900F546000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Super Mario 3D World + Bowser's Fury | `010028600EBDA000` | Released | 0.2.3 | - | - | 1.2.2: Supported, 1.1.0: Experimental | - | shaders | Adreno 740 (turnip) |
 | Super Mario Bros. Wonder | `010015100B514000` | Released | 0.2.3 | - | - | 1.0.0: Untested, 1.0.1: Untested, 1.2.0: Untested, 1.2.1: Supported | - | fps, aspect, shaders, prewarm | Adreno 740 (turnip), Adreno 740 (qualcomm) |
-| Super Mario Galaxy | `010099C022B96000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
+| Super Mario Galaxy | `010099C022B96000` | Released | 0.2.3 | - | - | Broken | - | shaders | Adreno 740 (turnip) |
 | Super Mario Galaxy 2 | `0100FD8022DAA000` | Released | 0.2.3 | - | - | Broken | - | shaders | Adreno 825 (turnip) |
 | Super Mario Odyssey | `0100000000010000` | Released | 0.2.3 | - | - | 1.3.0: Untested, 1.4.1: Supported | - | aspect, shaders, prewarm | Adreno 740 (turnip), Adreno 830 (turnip), Adreno 830 (qualcomm) |
 | Super Mario Party | `010036B0034E4000` | Coming | 0.3.0 | hid.vibration-session | - | Supported | - | shaders | Adreno 740 |

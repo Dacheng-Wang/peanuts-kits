@@ -322,7 +322,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 010097F018538000	DAVE THE DIVER	yes	0.2.3		unity		Experimental		fps,aspect,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 01009970122E4000	Borderlands 3 Ultimate Edition	yes	0.2.3		ue4		Supported		fps,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 010099A00BC1E000	Resident Evil 4	yes	0.2.3		custom		Experimental		aspect,shaders,prewarm	Adreno 740 (turnip)
-010099C022B96000	Super Mario Galaxy	yes	0.2.3		custom		Untested		shaders	
+010099C022B96000	Super Mario Galaxy	yes	0.2.3		custom		Broken		shaders	Adreno 740 (turnip)
 01009AD023F90000	PICROSS S CAPCOM CLASSICS edition	yes	0.2.3		custom		Untested		shaders	
 01009B2016104000	Picross S7	yes	0.2.3		custom	3	Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 01009B50139A8000	Doraemon Story of Seasons - Friends of the Great Kingdom	yes	0.2.3		unity		Supported		fps,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
