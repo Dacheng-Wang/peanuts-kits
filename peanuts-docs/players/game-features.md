@@ -485,7 +485,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Tetris Effect: Connected | `0100DE501433A000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip), Adreno 830 (turnip) |
 | The Binding of Isaac: Afterbirth+ | `010021C000B6A000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 740 (turnip) |
 | The Binding of Isaac: Rebirth | `01009BC00C38A000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
-| The Great Ace Attorney Chronicles | `010036E00FB20000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
+| The Great Ace Attorney Chronicles | `010036E00FB20000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 830 (turnip) |
 | THE HOUSE OF THE DEAD 2: Remake | `01007A3024D10000` | Released | 0.2.3 | - | - | 1.0.0: Untested, 1.0.2: Experimental | - | recommend, shaders | Adreno 730 (turnip) |
 | THE HOUSE OF THE DEAD: Remake | `010088401495E000` | Released | 0.2.3 | - | - | 1.0.0: Untested, 1.1.0: Experimental | - | recommend, shaders | Adreno 730 (turnip) |
 | The Hundred Line -Last Defense Academy- | `010093C0215B4000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 740 (qualcomm), Adreno 740 (turnip) |

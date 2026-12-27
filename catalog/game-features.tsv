@@ -105,7 +105,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 010035F022078000	DRAGON BALL: Sparking! ZERO	yes	0.2.3		ue4		Supported	patches	fps,shaders	Adreno 825 (turnip), Adreno 825 (qualcomm), Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 644 (turnip)
 0100367012A7E000	Iron Meat	yes	0.2.3		unity		Supported		shaders	Adreno 740 (turnip)
 010036B0034E4000	Super Mario Party	no	0.3.0	hid.vibration-session	custom		Supported		shaders	Adreno 740
-010036E00FB20000	The Great Ace Attorney Chronicles	yes	0.2.3		custom		Untested		shaders	
+010036E00FB20000	The Great Ace Attorney Chronicles	yes	0.2.3		custom		Supported		shaders	Adreno 830 (turnip)
 010038600B27E000	Bastion	yes	0.2.3		custom		Supported		shaders	Adreno 830 (turnip)
 010038B015560000	FINAL FANTASY TACTICS - The Ivalice Chronicles	yes	0.2.3		custom	1	1.2.0: Untested, 1.4.0: Untested, 1.5.0: Experimental	patches,extra-py	shaders	Adreno 740 (turnip)
 010038C00EC34000	UNDER NIGHT IN-BIRTH Exe:Late[cl-r]	yes	0.2.3		custom		Untested		shaders	
