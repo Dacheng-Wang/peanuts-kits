@@ -126,7 +126,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Diablo III: Eternal Collection | `01001B300B9BE000` | Released | 0.2.3 | - | - | Supported | - | aspect, shaders | Adreno 740 (turnip) |
 | Digimon Story Cyber Sleuth: Complete Edition | `010014E00DB56000` | Released | 0.2.3 | - | - | Broken | - | shaders | Adreno 740 (turnip) |
 | Digimon Story Time Stranger | `010062E01FE0C000` | Released | 0.2.3 | - | - | Supported | patches | fps, shaders, prewarm | Adreno 740 (qualcomm), Adreno 740 (turnip) |
-| Disco Elysium - The Final Cut | `01006C5015E84000` | Released | 0.2.3 | - | - | Experimental | - | fps, shaders | Adreno 830 (turnip), Adreno 830 (qualcomm) |
+| Disco Elysium - The Final Cut | `01006C5015E84000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 830 (turnip), Adreno 830 (qualcomm), Adreno 740 (turnip) |
 | Disgaea 4 Complete+ | `0100A9800E9B4000` | Released | 0.2.3 | - | 3 | Supported | - | shaders | Adreno 650 (turnip) |
 | Disney Dreamlight Valley | `0100D39012C1A000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip) |
 | Disney Epic Mickey: Rebrushed | `0100DA201EBF8000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |

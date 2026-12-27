@@ -219,7 +219,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 01006C100EC08000	Minecraft Dungeons	yes	0.2.3		ue4	3	Verified		fps,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 01006C300E9F0000	DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition	yes	0.2.3		ue4		1.0.3: Untested, 1.0.4: Supported		fps,shaders	Adreno 740 (turnip)
 01006C5012DCE000	Romance of the Three Kingdoms XIV with Power Up Kit (KR)	yes	0.2.3		custom	3	Supported		shaders	Adreno 840 (turnip)
-01006C5015E84000	Disco Elysium - The Final Cut	yes	0.2.3		custom		Experimental		fps,shaders	Adreno 830 (turnip), Adreno 830 (qualcomm)
+01006C5015E84000	Disco Elysium - The Final Cut	yes	0.2.3		custom		Supported		fps,shaders	Adreno 830 (turnip), Adreno 830 (qualcomm), Adreno 740 (turnip)
 01006C5027060000	Magical Girl Witch Trials	yes	0.2.3		unity		Untested		shaders	
 01006C7021024000	MotoGP 25	yes	0.2.3		ue4		Supported		shaders	Adreno 740 (turnip)
 01006D0017F7A000	Mario & Luigi: Brothership	yes	0.2.3		ue4		Supported		recommend,fps,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
