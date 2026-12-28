@@ -290,7 +290,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | NEO: The World Ends with You | `010043B013C5C000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (qualcomm), Adreno 740 (turnip) |
 | Neva | `01001D301B83A000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip) |
 | New Pokemon Snap | `0100F4300BF2C000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip) |
-| Ni no Kuni II: Revenant Kingdom | `0100BE7013E06000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 735 (turnip) |
+| Ni no Kuni II: Revenant Kingdom | `0100BE7013E06000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 735 (turnip), Adreno 840 (turnip) |
 | NieR:Automata The End of YoRHa Edition | `010056B015FE8000` | Released | 0.2.3 | - | - | 1.0.3: Untested, 1.0.2: Supported | patches | fps, shaders | Adreno 740 (turnip) |
 | NieR:Automata The End of YoRHa Edition | `0100B8E016F76000` | Released | 0.2.3 | - | - | Supported | patches | fps, shaders, prewarm | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Nine Sols | `0100D810170D0000` | Released | 0.2.3 | - | - | Supported | - | recommend, shaders | - |
